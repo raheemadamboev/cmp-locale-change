@@ -2,10 +2,11 @@
 
 compose-material3 = "1.10.0-alpha05"
 compose-activity = "1.13.0"
-lifecycle = "2.10.0-beta01"
+lifecycle = "2.10.0"
+datastore = "1.2.1"
 
-compose = "1.10.2"
-kotlin = "2.3.10"
+compose = "1.10.3"
+kotlin = "2.3.20"
 android = "9.1.0"
 
 sdk-min = "24"
@@ -24,6 +25,8 @@ compose-material3 = { module = "org.jetbrains.compose.material3:material3", vers
 compose-activity = { module = "androidx.activity:activity-compose", version.ref = "compose-activity" }
 lifecycle-runtime = { module = "org.jetbrains.androidx.lifecycle:lifecycle-runtime-compose", version.ref = "lifecycle" }
 lifecycle-viewmodel = { module = "org.jetbrains.androidx.lifecycle:lifecycle-viewmodel-compose", version.ref = "lifecycle" }
+datastore = { module = "androidx.datastore:datastore", version.ref = "datastore" }
+datastore-preferences = { module = "androidx.datastore:datastore-preferences", version.ref = "datastore" }
 
 [plugins]
 

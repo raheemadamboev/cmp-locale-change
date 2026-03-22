@@ -7,7 +7,7 @@ plugins {
 
 kotlin {
     android {
-        namespace = "xyz.teamgravity.cmpgradle9.shared"
+        namespace = "xyz.teamgravity.cmplocalechange.shared"
 
         compileSdk {
             version = release(libs.versions.sdk.compile.get().toInt()) {
@@ -47,10 +47,29 @@ kotlin {
             // lifecycle
             implementation(libs.lifecycle.runtime)
             implementation(libs.lifecycle.viewmodel)
+
+            // datastore
+            implementation(libs.datastore)
+            implementation(libs.datastore.preferences)
         }
     }
 }
 
 dependencies {
     androidRuntimeClasspath(libs.compose.tooling)
+}
+
+kotlin {
+    targets.all {
+        compilations.all {
+            compileTaskProvider.configure {
+                compilerOptions {
+                    freeCompilerArgs.addAll(
+                        "-opt-in=kotlinx.cinterop.ExperimentalForeignApi",
+                        "-Xexpect-actual-classes"
+                    )
+                }
+            }
+        }
+    }
 }

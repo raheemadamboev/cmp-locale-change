@@ -1,4 +1,4 @@
-package xyz.teamgravity.cmpgradle9
+package xyz.teamgravity.cmplocalechange
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity

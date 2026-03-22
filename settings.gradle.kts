@@ -1,4 +1,4 @@
-rootProject.name = "CMPGradle9"
+rootProject.name = "CMPLocaleChange"
 enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
 
 pluginManagement {

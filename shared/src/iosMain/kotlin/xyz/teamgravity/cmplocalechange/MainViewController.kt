@@ -1,4 +1,4 @@
-package xyz.teamgravity.cmpgradle9
+package xyz.teamgravity.cmplocalechange
 
 import androidx.compose.ui.window.ComposeUIViewController
 
